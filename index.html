@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Spare Hour Games</title>
+<meta name="description" content="Spare Hour Games is one person making small, friendly games in spare hours. First up: Zoomies, a swipe-to-dodge dog runner for Android.">
+<meta property="og:title" content="Spare Hour Games">
+<meta property="og:description" content="Small, friendly games made in spare hours by one person. First up: Zoomies, a swipe-to-dodge dog runner.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+  :root { --ink: #23281f; --muted: #5d6657; --bg: #fbf8f0; --card: #ffffff; --line: #e3dccb; --accent: #2f6b25;
+          --grass: #92d06a; --sand: #f3e4bf; --pill-bg: #fde3d0; --pill-ink: #7a3300; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #ecefe6; --muted: #a9b2a1; --bg: #161a14; --card: #1f251c; --line: #343c2f; --accent: #9fd38b;
+            --grass: #3f6b2c; --sand: #2a2a1e; --pill-bg: #4a2a14; --pill-ink: #ffd2b0; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 0 16px 48px; }
+  a { color: var(--accent); }
+  .top { border-top: 6px solid var(--grass); }
+  header { padding: 40px 0 8px; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 0 0 10px; letter-spacing: -0.01em; }
+  .lede { font-size: 18px; margin: 0; max-width: 34em; }
+  h2 { font-size: 19px; margin: 36px 0 12px; }
+  .game { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+  .game > img { display: block; width: 100%; height: auto; aspect-ratio: 720 / 352; background: var(--sand); }
+  .game-body { padding: 16px 18px 18px; }
+  .game-head { display: flex; align-items: flex-start; gap: 14px; }
+  .game-head img { width: 64px; height: 64px; border-radius: 14px; flex: none; }
+  .game-head h3 { font-size: 22px; line-height: 1.2; margin: 0; }
+  .game-head p { margin: 2px 0 0; color: var(--muted); }
+  .status { display: inline-block; margin: 14px 0 4px; padding: 3px 12px; border-radius: 10px;
+            background: var(--pill-bg); color: var(--pill-ink); font-size: 14px; font-weight: 600; }
+  .links { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px 20px; }
+  .find { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px; }
+  .find a { display: inline-block; padding: 8px 16px; border: 1px solid var(--line); border-radius: 999px;
+            background: var(--card); text-decoration: none; font-weight: 600; }
+  .find a:hover, .find a:focus-visible { border-color: var(--accent); }
+  footer { margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  footer p { margin: 0; }
+</style>
+</head>
+<body class="top">
+<main>
+
+<header>
+  <h1>Spare Hour Games</h1>
+  <p class="lede">Hi! Spare Hour Games is one person making small, friendly games in the hours left over
+  at the end of the day. Quick to pick up, nice to come back to.</p>
+</header>
+
+<h2>Games</h2>
+<article class="game" aria-labelledby="zoomies-title">
+  <img src="zoomies/banner.webp" srcset="zoomies/banner.webp 720w, zoomies/banner-1024.webp 1024w"
+       sizes="(min-width: 752px) 720px, 100vw" width="720" height="352"
+       alt="Zoomies title art: a dog in a red bandana dashes along a sandy park path past treats and a ball.">
+  <div class="game-body">
+    <div class="game-head">
+      <img src="icon-192.png" width="64" height="64" alt="">
+      <div>
+        <h3 id="zoomies-title">Zoomies</h3>
+        <p>A dog runner: swipe between three lanes as your dog dashes through the park, the beach and more, grabbing treats. Just don&#39;t run off the path.</p>
+      </div>
+    </div>
+    <p class="status">Coming to Google Play &middot; in testing now</p>
+    <!-- BECOME A TESTER: put the "Become a tester" button here once the test sign-up link exists. -->
+    <ul class="links">
+      <li><a href="zoomies/privacy.html">Zoomies privacy policy</a></li>
+    </ul>
+  </div>
+</article>
+
+<h2>Find me</h2>
+<ul class="find">
+  <li><a href="https://www.youtube.com/@sparehourgames">YouTube</a></li>
+  <li><a href="https://www.tiktok.com/@sparehourgames">TikTok</a></li>
+  <li><a href="mailto:sparehourgames@gmail.com">sparehourgames@gmail.com</a></li>
+</ul>
+
+<footer>
+  <p>&copy; 2026 Spare Hour Games</p>
+</footer>
+
+</main>
+</body>
+</html>
