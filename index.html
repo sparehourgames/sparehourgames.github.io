@@ -44,6 +44,17 @@
   .find a:hover, .find a:focus-visible { border-color: var(--accent); }
   footer { margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
   footer p { margin: 0; }
+  footer ul { margin: 6px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 4px 18px; }
+  .cta { margin: 22px 0 0; padding: 16px 18px; background: var(--card); border: 1px solid var(--line);
+         border-left: 6px solid var(--grass); border-radius: 14px; display: flex; flex-wrap: wrap;
+         align-items: center; gap: 12px 18px; }
+  .cta p { margin: 0; flex: 1 1 260px; }
+  .cta strong { display: block; font-size: 18px; }
+  .button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 10px 22px;
+            border-radius: 999px; background: var(--accent); color: var(--bg); font-weight: 700;
+            text-decoration: none; text-align: center; }
+  .button:hover, .button:focus-visible { filter: brightness(1.1); text-decoration: underline; }
+  @media (max-width: 480px) { .cta .button { display: flex; width: 100%; } }
 </style>
 </head>
 <body class="top">
@@ -53,6 +64,11 @@
   <h1>Spare Hour Games</h1>
   <p class="lede">Hi! Spare Hour Games is one person making small, friendly games in the hours left over
   at the end of the day. Quick to pick up, nice to come back to.</p>
+  <div class="cta">
+    <p><strong>Zoomies needs testers!</strong> Got an Android phone and live in the US? Help test the game
+    before it comes out. It&#39;s free and takes three quick steps.</p>
+    <a class="button" href="testers.html">Become a tester</a>
+  </div>
 </header>
 
 <h2>Games</h2>
@@ -69,8 +85,8 @@
       </div>
     </div>
     <p class="status">Coming to Google Play &middot; in testing now</p>
-    <!-- BECOME A TESTER: put the "Become a tester" button here once the test sign-up link exists. -->
     <ul class="links">
+      <li><a href="testers.html">Become a tester</a></li>
       <li><a href="zoomies/privacy.html">Zoomies privacy policy</a></li>
     </ul>
   </div>
@@ -85,6 +101,10 @@
 
 <footer>
   <p>&copy; 2026 Spare Hour Games</p>
+  <ul>
+    <li><a href="testers.html">Become a tester</a></li>
+    <li><a href="zoomies/privacy.html">Zoomies privacy policy</a></li>
+  </ul>
 </footer>
 
 </main>

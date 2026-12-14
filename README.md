@@ -5,6 +5,9 @@ GitHub Pages at https://sparehourgames.github.io/ .
 
 - `index.html`: the home page, with the studio's games and links.
 - `zoomies/privacy.html`: the privacy policy for Zoomies (Android).
+- `testers.html`: "Become a tester" page for the Zoomies closed test on Google Play
+  (join the Google Group, opt in, install), linked from the top of the home page.
+  GitHub Pages also serves it at `/testers`.
 - `404.html`: the page GitHub Pages shows for a missing URL.
 
 Plain HTML and CSS with no build step, no scripts, no outside fonts and no
